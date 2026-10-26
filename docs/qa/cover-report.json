@@ -1,0 +1,38 @@
+[
+  {
+    "viewport": 375,
+    "dimensions": {
+      "width": 1086,
+      "height": 1448,
+      "position": "50% 20%"
+    },
+    "horizontalOverflow": false
+  },
+  {
+    "viewport": 390,
+    "dimensions": {
+      "width": 1086,
+      "height": 1448,
+      "position": "50% 20%"
+    },
+    "horizontalOverflow": false
+  },
+  {
+    "viewport": 430,
+    "dimensions": {
+      "width": 1086,
+      "height": 1448,
+      "position": "50% 20%"
+    },
+    "horizontalOverflow": false
+  },
+  {
+    "viewport": 1440,
+    "dimensions": {
+      "width": 1086,
+      "height": 1448,
+      "position": "50% 20%"
+    },
+    "horizontalOverflow": false
+  }
+]

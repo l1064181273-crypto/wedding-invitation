@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-26",
+  "engine": "Chromium",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "before": {
+    "paused": true,
+    "preload": "none",
+    "loop": true,
+    "src": "/music/zhe-jiu-shi-ai.mp3"
+  },
+  "playing": {
+    "duration": 292.431361,
+    "currentTime": 0.16896,
+    "volume": 0.3,
+    "loop": true,
+    "error": null
+  },
+  "manualPausePersists": true,
+  "resumeVerified": true,
+  "loopVerified": true,
+  "looped": {
+    "currentTime": 0,
+    "paused": false,
+    "error": null
+  },
+  "uncaughtErrors": []
+}
