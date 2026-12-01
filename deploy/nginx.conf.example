@@ -1,0 +1,39 @@
+# 婚礼请柬静态站配置示例（Linux + Nginx）。
+# 当前仅监听本机，供备案完成前在服务器内部自查。
+# 备案通过并配置正式域名、HTTPS 后，再按实际环境开启公网监听。
+server {
+    listen 127.0.0.1:8080;
+    server_name lihaonany.cn;
+
+    # 将 dist/ 内的文件上传到这个目录，目录中应直接包含 index.html。
+    root /var/www/wedding;
+    index index.html;
+    autoindex off;
+
+    location = /index.html {
+        add_header Cache-Control "no-cache";
+    }
+
+    # Vite 构建文件带哈希，可以长期缓存；缺失资源返回真实404。
+    location /assets/ {
+        try_files $uri =404;
+        expires 1y;
+        add_header Cache-Control "public, immutable";
+    }
+
+    # 照片、音乐为固定文件名，便于更新后及时生效。
+    # Nginx 静态文件服务原生支持音频 Range 请求，无需Node服务代理。
+    location /images/ {
+        try_files $uri =404;
+        expires 1h;
+    }
+    location /music/ {
+        try_files $uri =404;
+        expires 1h;
+    }
+
+    # 当前请柬只有根页面、查询参数和锚点，不使用前端路径路由。
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}

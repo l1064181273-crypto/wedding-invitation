@@ -1,0 +1,44 @@
+{
+  "date": "2026-10-26",
+  "site_url": "https://comforting-liger-4a3627.netlify.app",
+  "site_id": "f8a42bd4-39be-403d-9adc-7b0ffccfffba",
+  "deploy_id": "6adf4f9db64d46ed903e192a",
+  "visibility": "public",
+  "authorization": "用户明确允许将此 Netlify 站点设为公开",
+  "before": {
+    "anonymous_http": 401,
+    "redirect": "Netlify login"
+  },
+  "after": {
+    "anonymous_http": 200,
+    "browser_title": "浩楠与艳艳 · 婚礼邀请",
+    "checks": [
+      {
+        "name": "script",
+        "exit_code": 0,
+        "result": "HTTP=200 content_type=application/javascript; charset=UTF-8 bytes=262123"
+      },
+      {
+        "name": "style",
+        "exit_code": 0,
+        "result": "HTTP=200 content_type=text/css; charset=UTF-8 bytes=36008"
+      },
+      {
+        "name": "cover",
+        "exit_code": 0,
+        "result": "HTTP=200 content_type=image/webp bytes=134158"
+      },
+      {
+        "name": "music_range",
+        "exit_code": 0,
+        "result": "HTTP=206 content_type=audio/mpeg bytes=1024"
+      },
+      {
+        "name": "guest",
+        "exit_code": 0,
+        "result": "HTTP=200 content_type=text/html; charset=UTF-8 bytes=1468"
+      }
+    ]
+  },
+  "wechat_on_mobile_network": "Not yet verified"
+}

@@ -74,7 +74,7 @@ export const weddingConfig: WeddingConfig = {
     title: '浩楠与艳艳 · 婚礼邀请',
     description: '山水一程，三生有幸。诚邀你与我们一起，见证爱的下一章。',
     invitationId: 'haonan-yanyan-20271004', // 更换婚礼时修改，用于隔离本机 Mock 数据。
-    url: 'https://haonan-yanyan-wedding-2027.quiet-pony-7652.chatgpt.site', // 当前预览域名，用于分享预览图片。
+    url: 'https://lihaonany.cn', // 正式域名；待ECS部署、备案和HTTPS配置完成后启用。
   },
   couple: {
     groom: {
